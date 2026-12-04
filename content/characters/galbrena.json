@@ -11,7 +11,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Galbrena",
-    "scrapedAt": "2026-12-03T07:42:10.864Z",
+    "scrapedAt": "2026-12-04T08:00:43.903Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
