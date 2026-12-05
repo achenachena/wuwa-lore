@@ -11,7 +11,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Mornye",
-    "scrapedAt": "2026-12-04T20:57:29.018Z",
+    "scrapedAt": "2026-12-05T07:58:19.680Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
