@@ -13,7 +13,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Jiyan",
-    "scrapedAt": "2026-12-05T20:39:01.396Z",
+    "scrapedAt": "2026-12-06T07:45:32.004Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
