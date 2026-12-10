@@ -13,7 +13,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Buling",
-    "scrapedAt": "2026-12-10T03:16:59.541Z",
+    "scrapedAt": "2026-12-10T22:59:35.242Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
