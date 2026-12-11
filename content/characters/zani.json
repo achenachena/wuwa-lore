@@ -11,7 +11,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Zani",
-    "scrapedAt": "2026-12-10T22:59:35.242Z",
+    "scrapedAt": "2026-12-11T15:19:23.977Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
