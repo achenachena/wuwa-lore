@@ -11,7 +11,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Cartethyia",
-    "scrapedAt": "2026-12-15T14:04:59.621Z",
+    "scrapedAt": "2026-12-16T08:41:05.984Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
