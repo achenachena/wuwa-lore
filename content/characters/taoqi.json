@@ -13,7 +13,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Taoqi",
-    "scrapedAt": "2026-12-17T06:02:04.746Z",
+    "scrapedAt": "2026-12-17T13:21:36.244Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
