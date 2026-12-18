@@ -13,7 +13,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Youhu",
-    "scrapedAt": "2026-12-18T12:57:12.316Z",
+    "scrapedAt": "2026-12-18T22:08:27.703Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
