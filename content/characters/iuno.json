@@ -11,7 +11,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Iuno",
-    "scrapedAt": "2026-12-18T22:08:27.703Z",
+    "scrapedAt": "2026-12-19T05:24:10.970Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
