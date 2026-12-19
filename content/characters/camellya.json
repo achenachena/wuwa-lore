@@ -11,7 +11,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Camellya",
-    "scrapedAt": "2026-12-19T05:24:10.970Z",
+    "scrapedAt": "2026-12-19T12:26:11.431Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }

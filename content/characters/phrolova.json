@@ -7,11 +7,11 @@
   "faction": "Fractsidus",
   "rarity": 5,
   "releaseVersion": "2.5",
-  "profile": "She is a particularly powerful Resonator and a former Overseer of the Fractsidus. Her forte can manipulate and transfigure the frequencies of humans, Echoes, and Tacet Discords alike.",
+  "profile": "She is a particularly powerful Resonator and an Overseer of the Fractsidus. Her forte can manipulate and transfigure the frequencies of humans, Echoes, and Tacet Discords alike.",
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Phrolova",
-    "scrapedAt": "2026-12-19T05:24:10.970Z",
+    "scrapedAt": "2026-12-19T12:26:11.431Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
