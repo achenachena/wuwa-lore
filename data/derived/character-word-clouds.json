@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:21:34.190Z",
+  "generatedAt": "2026-12-20T12:36:44.110Z",
   "source": {
     "name": "encore.moe+fandom-voicelines",
     "tokenMethod": "intl-segmenter+bigram",
@@ -20714,7 +20714,7 @@
     {
       "characterId": "yangyang",
       "locale": "zh-Hans",
-      "lineCount": 1256,
+      "lineCount": 1255,
       "terms": [
         {
           "term": "残象",

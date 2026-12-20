@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:17:29.541Z",
+  "generatedAt": "2026-12-20T12:35:33.975Z",
   "source": {
     "name": "encore.moe+wutheringwaves.fandom.com",
     "baseUrl": "https://api.encore.moe",
@@ -3971,7 +3971,7 @@
       "version": "1.0",
       "half": "a",
       "versionHalf": "1.0-a",
-      "lineCount": 112,
+      "lineCount": 111,
       "encoreStoryIds": [
         100005
       ],
