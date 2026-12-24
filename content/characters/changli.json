@@ -13,7 +13,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Changli",
-    "scrapedAt": "2026-12-24T06:19:02.289Z",
+    "scrapedAt": "2026-12-24T18:53:31.597Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
