@@ -13,7 +13,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Qiuyuan",
-    "scrapedAt": "2026-12-24T18:53:31.597Z",
+    "scrapedAt": "2026-12-25T06:20:12.278Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
