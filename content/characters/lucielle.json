@@ -1,0 +1,17 @@
+{
+  "id": "lucielle",
+  "name": "Lucielle",
+  "aliases": [],
+  "element": "Spectro",
+  "weapon": "Pistols",
+  "faction": "Buffalo Rock",
+  "rarity": 5,
+  "releaseVersion": "4.0",
+  "profile": "Profile text unavailable from source.",
+  "locale": "en-US",
+  "source": {
+    "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Lucielle",
+    "scrapedAt": "2026-12-25T18:47:46.583Z",
+    "editor": "scripts/sync-fandom-data.ts"
+  }
+}

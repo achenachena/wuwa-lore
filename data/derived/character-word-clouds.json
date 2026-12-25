@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:23:56.925Z",
+  "generatedAt": "2026-12-25T18:52:29.821Z",
   "source": {
     "name": "encore.moe+fandom-voicelines",
     "tokenMethod": "intl-segmenter+bigram",
@@ -836,6 +836,296 @@
         {
           "term": "made",
           "count": 13
+        }
+      ]
+    },
+    {
+      "characterId": "anna",
+      "locale": "zh-Hans",
+      "lineCount": 2,
+      "terms": [
+        {
+          "term": "大家",
+          "count": 4
+        },
+        {
+          "term": "东西",
+          "count": 4
+        },
+        {
+          "term": "不少",
+          "count": 2
+        },
+        {
+          "term": "筹码",
+          "count": 2
+        },
+        {
+          "term": "都是",
+          "count": 2
+        },
+        {
+          "term": "了一",
+          "count": 2
+        },
+        {
+          "term": "里面",
+          "count": 2
+        },
+        {
+          "term": "拿出",
+          "count": 2
+        },
+        {
+          "term": "拍卖",
+          "count": 2
+        },
+        {
+          "term": "清楚",
+          "count": 2
+        },
+        {
+          "term": "我想",
+          "count": 2
+        },
+        {
+          "term": "以及",
+          "count": 2
+        },
+        {
+          "term": "意味",
+          "count": 2
+        },
+        {
+          "term": "意愿",
+          "count": 2
+        },
+        {
+          "term": "准备",
+          "count": 2
+        },
+        {
+          "term": "备了",
+          "count": 1
+        },
+        {
+          "term": "场拍",
+          "count": 1
+        },
+        {
+          "term": "出什",
+          "count": 1
+        },
+        {
+          "term": "楚那",
+          "count": 1
+        },
+        {
+          "term": "的意",
+          "count": 1
+        },
+        {
+          "term": "都清",
+          "count": 1
+        },
+        {
+          "term": "好东",
+          "count": 1
+        },
+        {
+          "term": "及你",
+          "count": 1
+        },
+        {
+          "term": "家的",
+          "count": 1
+        },
+        {
+          "term": "家都",
+          "count": 1
+        },
+        {
+          "term": "家了",
+          "count": 1
+        },
+        {
+          "term": "老买",
+          "count": 1
+        },
+        {
+          "term": "买家",
+          "count": 1
+        },
+        {
+          "term": "卖会",
+          "count": 1
+        },
+        {
+          "term": "么筹",
+          "count": 1
+        },
+        {
+          "term": "们都",
+          "count": 1
+        },
+        {
+          "term": "们能",
+          "count": 1
+        },
+        {
+          "term": "面有",
+          "count": 1
+        },
+        {
+          "term": "能拿",
+          "count": 1
+        },
+        {
+          "term": "少好",
+          "count": 1
+        },
+        {
+          "term": "是老",
+          "count": 1
+        },
+        {
+          "term": "听大",
+          "count": 1
+        },
+        {
+          "term": "听听",
+          "count": 1
+        },
+        {
+          "term": "味着",
+          "count": 1
+        },
+        {
+          "term": "我准",
+          "count": 1
+        },
+        {
+          "term": "西意",
+          "count": 1
+        },
+        {
+          "term": "想听",
+          "count": 1
+        },
+        {
+          "term": "些东",
+          "count": 1
+        },
+        {
+          "term": "一场",
+          "count": 1
+        },
+        {
+          "term": "有不",
+          "count": 1
+        },
+        {
+          "term": "着什",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "characterId": "anna",
+      "locale": "en",
+      "lineCount": 2,
+      "terms": [
+        {
+          "term": "items",
+          "count": 2
+        },
+        {
+          "term": "you're",
+          "count": 2
+        },
+        {
+          "term": "arranged",
+          "count": 1
+        },
+        {
+          "term": "auction",
+          "count": 1
+        },
+        {
+          "term": "exceptional",
+          "count": 1
+        },
+        {
+          "term": "few",
+          "count": 1
+        },
+        {
+          "term": "hear",
+          "count": 1
+        },
+        {
+          "term": "i'd",
+          "count": 1
+        },
+        {
+          "term": "i've",
+          "count": 1
+        },
+        {
+          "term": "know",
+          "count": 1
+        },
+        {
+          "term": "lay",
+          "count": 1
+        },
+        {
+          "term": "longstanding",
+          "count": 1
+        },
+        {
+          "term": "offer",
+          "count": 1
+        },
+        {
+          "term": "patrons",
+          "count": 1
+        },
+        {
+          "term": "point",
+          "count": 1
+        },
+        {
+          "term": "precisely",
+          "count": 1
+        },
+        {
+          "term": "prepared",
+          "count": 1
+        },
+        {
+          "term": "quite",
+          "count": 1
+        },
+        {
+          "term": "represent",
+          "count": 1
+        },
+        {
+          "term": "since",
+          "count": 1
+        },
+        {
+          "term": "such",
+          "count": 1
+        },
+        {
+          "term": "table",
+          "count": 1
+        },
+        {
+          "term": "thoughts",
+          "count": 1
         }
       ]
     },

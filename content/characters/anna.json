@@ -1,0 +1,17 @@
+{
+  "id": "anna",
+  "name": "Anna",
+  "aliases": [],
+  "element": "Fusion",
+  "weapon": "Rectifier",
+  "faction": "New Federation Capital",
+  "rarity": 5,
+  "releaseVersion": "4.0",
+  "profile": "She is the mistress of Old Eden,",
+  "locale": "en-US",
+  "source": {
+    "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Anna",
+    "scrapedAt": "2026-12-25T18:47:46.583Z",
+    "editor": "scripts/sync-fandom-data.ts"
+  }
+}

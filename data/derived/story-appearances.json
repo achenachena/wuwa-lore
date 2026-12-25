@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:22:37.159Z",
+  "generatedAt": "2026-12-25T18:51:25.816Z",
   "source": {
     "questMapFile": "content/stories/quest-half-map.json",
     "fandomApi": "https://wutheringwaves.fandom.com/api.php",
@@ -105,6 +105,15 @@
       "version": "3.0",
       "half": "a",
       "versionHalf": "3.0-a"
+    },
+    {
+      "characterId": "anna",
+      "questId": "a-bouquet-for-tomorrow",
+      "wikiTitle": "A Bouquet for Tomorrow",
+      "nameZh": "予以明日的花束",
+      "version": "3.8",
+      "half": "a",
+      "versionHalf": "3.8-a"
     },
     {
       "characterId": "augusta",

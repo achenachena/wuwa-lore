@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:23:24.987Z",
+  "generatedAt": "2026-12-25T18:52:07.382Z",
   "rows": [
     {
       "characterId": "aalto",
@@ -104,13 +104,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 66,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Aalto%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "aalto",
@@ -215,13 +219,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Aalto%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "aalto",
@@ -326,13 +334,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Aalto%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "aalto",
@@ -437,13 +449,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 67,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Aalto%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "aemeath",
@@ -548,13 +564,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 118,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Aemeath%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "aemeath",
@@ -659,13 +679,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 118,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Aemeath%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "aemeath",
@@ -770,13 +794,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 118,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Aemeath%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "aemeath",
@@ -881,13 +909,477 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 118,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Aemeath%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
+    },
+    {
+      "characterId": "anna",
+      "debutVersion": "4.0",
+      "locale": "en-US",
+      "sourcePageTitle": "Anna/Voicelines",
+      "sourcePageExists": false,
+      "sourceLatestRevisionAt": null,
+      "sourceRevisionCount": 0,
+      "countMethod": "tx_key_unique_nonempty",
+      "qualityStatus": "missing_source",
+      "currentLineCount": 0,
+      "perVersionLineCounts": [
+        {
+          "version": "1.0",
+          "lineCount": 0
+        },
+        {
+          "version": "1.1",
+          "lineCount": 0
+        },
+        {
+          "version": "1.2",
+          "lineCount": 0
+        },
+        {
+          "version": "1.3",
+          "lineCount": 0
+        },
+        {
+          "version": "1.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.0",
+          "lineCount": 0
+        },
+        {
+          "version": "2.1",
+          "lineCount": 0
+        },
+        {
+          "version": "2.2",
+          "lineCount": 0
+        },
+        {
+          "version": "2.3",
+          "lineCount": 0
+        },
+        {
+          "version": "2.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.5",
+          "lineCount": 0
+        },
+        {
+          "version": "2.6",
+          "lineCount": 0
+        },
+        {
+          "version": "2.7",
+          "lineCount": 0
+        },
+        {
+          "version": "2.8",
+          "lineCount": 0
+        },
+        {
+          "version": "3.0",
+          "lineCount": 0
+        },
+        {
+          "version": "3.1",
+          "lineCount": 0
+        },
+        {
+          "version": "3.2",
+          "lineCount": 0
+        },
+        {
+          "version": "3.3",
+          "lineCount": 0
+        },
+        {
+          "version": "3.4",
+          "lineCount": 0
+        },
+        {
+          "version": "3.5",
+          "lineCount": 0
+        },
+        {
+          "version": "3.6",
+          "lineCount": 0
+        },
+        {
+          "version": "3.7",
+          "lineCount": 0
+        },
+        {
+          "version": "3.8",
+          "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
+        }
+      ],
+      "totalLineCount": 0,
+      "sources": [
+        "https://wutheringwaves.fandom.com/wiki/Anna%2FVoicelines"
+      ],
+      "generatedAt": "2026-12-25T18:47:46.583Z"
+    },
+    {
+      "characterId": "anna",
+      "debutVersion": "4.0",
+      "locale": "ja-JP",
+      "sourcePageTitle": "Anna/Voicelines/Japanese",
+      "sourcePageExists": false,
+      "sourceLatestRevisionAt": null,
+      "sourceRevisionCount": 0,
+      "countMethod": "tx_key_unique_nonempty",
+      "qualityStatus": "missing_source",
+      "currentLineCount": 0,
+      "perVersionLineCounts": [
+        {
+          "version": "1.0",
+          "lineCount": 0
+        },
+        {
+          "version": "1.1",
+          "lineCount": 0
+        },
+        {
+          "version": "1.2",
+          "lineCount": 0
+        },
+        {
+          "version": "1.3",
+          "lineCount": 0
+        },
+        {
+          "version": "1.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.0",
+          "lineCount": 0
+        },
+        {
+          "version": "2.1",
+          "lineCount": 0
+        },
+        {
+          "version": "2.2",
+          "lineCount": 0
+        },
+        {
+          "version": "2.3",
+          "lineCount": 0
+        },
+        {
+          "version": "2.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.5",
+          "lineCount": 0
+        },
+        {
+          "version": "2.6",
+          "lineCount": 0
+        },
+        {
+          "version": "2.7",
+          "lineCount": 0
+        },
+        {
+          "version": "2.8",
+          "lineCount": 0
+        },
+        {
+          "version": "3.0",
+          "lineCount": 0
+        },
+        {
+          "version": "3.1",
+          "lineCount": 0
+        },
+        {
+          "version": "3.2",
+          "lineCount": 0
+        },
+        {
+          "version": "3.3",
+          "lineCount": 0
+        },
+        {
+          "version": "3.4",
+          "lineCount": 0
+        },
+        {
+          "version": "3.5",
+          "lineCount": 0
+        },
+        {
+          "version": "3.6",
+          "lineCount": 0
+        },
+        {
+          "version": "3.7",
+          "lineCount": 0
+        },
+        {
+          "version": "3.8",
+          "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
+        }
+      ],
+      "totalLineCount": 0,
+      "sources": [
+        "https://wutheringwaves.fandom.com/wiki/Anna%2FVoicelines%2FJapanese"
+      ],
+      "generatedAt": "2026-12-25T18:47:46.583Z"
+    },
+    {
+      "characterId": "anna",
+      "debutVersion": "4.0",
+      "locale": "ko-KR",
+      "sourcePageTitle": "Anna/Voicelines/Korean",
+      "sourcePageExists": false,
+      "sourceLatestRevisionAt": null,
+      "sourceRevisionCount": 0,
+      "countMethod": "tx_key_unique_nonempty",
+      "qualityStatus": "missing_source",
+      "currentLineCount": 0,
+      "perVersionLineCounts": [
+        {
+          "version": "1.0",
+          "lineCount": 0
+        },
+        {
+          "version": "1.1",
+          "lineCount": 0
+        },
+        {
+          "version": "1.2",
+          "lineCount": 0
+        },
+        {
+          "version": "1.3",
+          "lineCount": 0
+        },
+        {
+          "version": "1.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.0",
+          "lineCount": 0
+        },
+        {
+          "version": "2.1",
+          "lineCount": 0
+        },
+        {
+          "version": "2.2",
+          "lineCount": 0
+        },
+        {
+          "version": "2.3",
+          "lineCount": 0
+        },
+        {
+          "version": "2.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.5",
+          "lineCount": 0
+        },
+        {
+          "version": "2.6",
+          "lineCount": 0
+        },
+        {
+          "version": "2.7",
+          "lineCount": 0
+        },
+        {
+          "version": "2.8",
+          "lineCount": 0
+        },
+        {
+          "version": "3.0",
+          "lineCount": 0
+        },
+        {
+          "version": "3.1",
+          "lineCount": 0
+        },
+        {
+          "version": "3.2",
+          "lineCount": 0
+        },
+        {
+          "version": "3.3",
+          "lineCount": 0
+        },
+        {
+          "version": "3.4",
+          "lineCount": 0
+        },
+        {
+          "version": "3.5",
+          "lineCount": 0
+        },
+        {
+          "version": "3.6",
+          "lineCount": 0
+        },
+        {
+          "version": "3.7",
+          "lineCount": 0
+        },
+        {
+          "version": "3.8",
+          "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
+        }
+      ],
+      "totalLineCount": 0,
+      "sources": [
+        "https://wutheringwaves.fandom.com/wiki/Anna%2FVoicelines%2FKorean"
+      ],
+      "generatedAt": "2026-12-25T18:47:46.583Z"
+    },
+    {
+      "characterId": "anna",
+      "debutVersion": "4.0",
+      "locale": "zh-CN",
+      "sourcePageTitle": "Anna/Voicelines/Chinese",
+      "sourcePageExists": false,
+      "sourceLatestRevisionAt": null,
+      "sourceRevisionCount": 0,
+      "countMethod": "tx_key_unique_nonempty",
+      "qualityStatus": "missing_source",
+      "currentLineCount": 0,
+      "perVersionLineCounts": [
+        {
+          "version": "1.0",
+          "lineCount": 0
+        },
+        {
+          "version": "1.1",
+          "lineCount": 0
+        },
+        {
+          "version": "1.2",
+          "lineCount": 0
+        },
+        {
+          "version": "1.3",
+          "lineCount": 0
+        },
+        {
+          "version": "1.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.0",
+          "lineCount": 0
+        },
+        {
+          "version": "2.1",
+          "lineCount": 0
+        },
+        {
+          "version": "2.2",
+          "lineCount": 0
+        },
+        {
+          "version": "2.3",
+          "lineCount": 0
+        },
+        {
+          "version": "2.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.5",
+          "lineCount": 0
+        },
+        {
+          "version": "2.6",
+          "lineCount": 0
+        },
+        {
+          "version": "2.7",
+          "lineCount": 0
+        },
+        {
+          "version": "2.8",
+          "lineCount": 0
+        },
+        {
+          "version": "3.0",
+          "lineCount": 0
+        },
+        {
+          "version": "3.1",
+          "lineCount": 0
+        },
+        {
+          "version": "3.2",
+          "lineCount": 0
+        },
+        {
+          "version": "3.3",
+          "lineCount": 0
+        },
+        {
+          "version": "3.4",
+          "lineCount": 0
+        },
+        {
+          "version": "3.5",
+          "lineCount": 0
+        },
+        {
+          "version": "3.6",
+          "lineCount": 0
+        },
+        {
+          "version": "3.7",
+          "lineCount": 0
+        },
+        {
+          "version": "3.8",
+          "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
+        }
+      ],
+      "totalLineCount": 0,
+      "sources": [
+        "https://wutheringwaves.fandom.com/wiki/Anna%2FVoicelines%2FChinese"
+      ],
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "augusta",
@@ -992,13 +1484,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Augusta%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "augusta",
@@ -1103,13 +1599,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Augusta%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "augusta",
@@ -1214,13 +1714,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Augusta%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "augusta",
@@ -1325,13 +1829,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Augusta%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "baizhi",
@@ -1436,13 +1944,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Baizhi%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "baizhi",
@@ -1547,13 +2059,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 59,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Baizhi%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "baizhi",
@@ -1658,13 +2174,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 59,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Baizhi%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "baizhi",
@@ -1769,13 +2289,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 59,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Baizhi%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "brant",
@@ -1880,13 +2404,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Brant%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "brant",
@@ -1991,13 +2519,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 64,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Brant%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "brant",
@@ -2102,13 +2634,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 64,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Brant%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "brant",
@@ -2213,13 +2749,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 64,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Brant%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "buling",
@@ -2324,13 +2864,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Buling%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "buling",
@@ -2435,13 +2979,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Buling%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "buling",
@@ -2546,13 +3094,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Buling%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "buling",
@@ -2657,13 +3209,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Buling%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "calcharo",
@@ -2768,13 +3324,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 77,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Calcharo%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "calcharo",
@@ -2879,13 +3439,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 70,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Calcharo%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "calcharo",
@@ -2990,13 +3554,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 70,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Calcharo%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "calcharo",
@@ -3101,13 +3669,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Calcharo%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "camellya",
@@ -3212,13 +3784,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Camellya%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "camellya",
@@ -3323,13 +3899,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Camellya%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "camellya",
@@ -3434,13 +4014,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Camellya%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "camellya",
@@ -3545,13 +4129,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Camellya%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "cantarella",
@@ -3656,13 +4244,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Cantarella%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "cantarella",
@@ -3767,13 +4359,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 67,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Cantarella%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "cantarella",
@@ -3878,13 +4474,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 67,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Cantarella%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "cantarella",
@@ -3989,13 +4589,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 67,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Cantarella%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "carlotta",
@@ -4100,13 +4704,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Carlotta%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "carlotta",
@@ -4211,13 +4819,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Carlotta%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "carlotta",
@@ -4322,13 +4934,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Carlotta%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "carlotta",
@@ -4433,13 +5049,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Carlotta%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "cartethyia",
@@ -4544,13 +5164,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 99,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Cartethyia%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "cartethyia",
@@ -4655,13 +5279,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 105,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Cartethyia%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "cartethyia",
@@ -4766,13 +5394,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 105,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Cartethyia%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "cartethyia",
@@ -4877,13 +5509,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 105,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Cartethyia%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "changli",
@@ -4988,13 +5624,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 68,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Changli%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "changli",
@@ -5099,13 +5739,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 67,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Changli%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "changli",
@@ -5210,13 +5854,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 67,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Changli%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "changli",
@@ -5321,13 +5969,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 67,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Changli%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "chisa",
@@ -5432,13 +6084,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 68,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Chisa%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "chisa",
@@ -5543,13 +6199,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 70,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Chisa%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "chisa",
@@ -5654,13 +6314,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 70,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Chisa%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "chisa",
@@ -5765,13 +6429,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 70,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Chisa%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "chixia",
@@ -5876,13 +6544,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Chixia%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "chixia",
@@ -5987,13 +6659,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Chixia%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "chixia",
@@ -6098,13 +6774,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Chixia%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "chixia",
@@ -6209,13 +6889,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Chixia%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "ciaccona",
@@ -6320,13 +7004,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Ciaccona%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "ciaccona",
@@ -6431,13 +7119,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Ciaccona%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "ciaccona",
@@ -6542,13 +7234,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Ciaccona%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "ciaccona",
@@ -6653,13 +7349,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Ciaccona%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "danjin",
@@ -6764,13 +7464,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 63,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Danjin%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "danjin",
@@ -6875,13 +7579,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 61,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Danjin%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "danjin",
@@ -6986,13 +7694,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 61,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Danjin%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "danjin",
@@ -7097,13 +7809,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 61,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Danjin%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "denia",
@@ -7208,13 +7924,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 97,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Denia%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "denia",
@@ -7319,13 +8039,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 95,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Denia%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "denia",
@@ -7430,13 +8154,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 95,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Denia%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "denia",
@@ -7541,13 +8269,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 95,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Denia%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "encore",
@@ -7652,13 +8384,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 66,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Encore%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "encore",
@@ -7763,13 +8499,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 69,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Encore%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "encore",
@@ -7874,13 +8614,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 68,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Encore%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "encore",
@@ -7985,13 +8729,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 68,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Encore%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "galbrena",
@@ -8096,13 +8844,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 70,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Galbrena%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "galbrena",
@@ -8207,13 +8959,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Galbrena%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "galbrena",
@@ -8318,13 +9074,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Galbrena%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "galbrena",
@@ -8429,13 +9189,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Galbrena%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "hiyuki",
@@ -8540,13 +9304,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 85,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Hiyuki%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "hiyuki",
@@ -8651,13 +9419,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Hiyuki%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "hiyuki",
@@ -8762,13 +9534,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Hiyuki%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "hiyuki",
@@ -8873,13 +9649,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Hiyuki%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "hsin",
@@ -8984,13 +9764,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Hsin%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "hsin",
@@ -9095,13 +9879,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Hsin%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "hsin",
@@ -9206,13 +9994,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Hsin%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "hsin",
@@ -9317,13 +10109,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Hsin%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "iuno",
@@ -9428,13 +10224,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 85,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Iuno%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "iuno",
@@ -9539,13 +10339,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Iuno%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "iuno",
@@ -9650,13 +10454,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Iuno%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "iuno",
@@ -9761,13 +10569,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Iuno%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jianxin",
@@ -9872,13 +10684,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jianxin%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jianxin",
@@ -9983,13 +10799,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jianxin%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jianxin",
@@ -10094,13 +10914,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jianxin%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jianxin",
@@ -10205,13 +11029,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jianxin%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jingran",
@@ -10316,13 +11144,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jingran%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jingran",
@@ -10427,13 +11259,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jingran%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jingran",
@@ -10538,13 +11374,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jingran%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jingran",
@@ -10649,13 +11489,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jingran%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jinhsi",
@@ -10760,13 +11604,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jinhsi%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jinhsi",
@@ -10871,13 +11719,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jinhsi%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jinhsi",
@@ -10982,13 +11834,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jinhsi%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jinhsi",
@@ -11093,13 +11949,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jinhsi%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jiyan",
@@ -11204,13 +12064,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 63,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jiyan%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jiyan",
@@ -11315,13 +12179,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jiyan%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jiyan",
@@ -11426,13 +12294,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jiyan%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "jiyan",
@@ -11537,13 +12409,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Jiyan%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lily",
@@ -11648,13 +12524,17 @@
         {
           "version": "3.8",
           "lineCount": 73
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lily%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lily",
@@ -11759,13 +12639,17 @@
         {
           "version": "3.8",
           "lineCount": 73
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lily%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lily",
@@ -11870,13 +12754,17 @@
         {
           "version": "3.8",
           "lineCount": 73
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lily%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lily",
@@ -11981,13 +12869,17 @@
         {
           "version": "3.8",
           "lineCount": 73
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lily%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lingyang",
@@ -12092,13 +12984,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lingyang%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lingyang",
@@ -12203,13 +13099,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lingyang%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lingyang",
@@ -12314,13 +13214,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lingyang%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lingyang",
@@ -12425,13 +13329,477 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lingyang%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
+    },
+    {
+      "characterId": "lucielle",
+      "debutVersion": "4.0",
+      "locale": "en-US",
+      "sourcePageTitle": "Lucielle/Voicelines",
+      "sourcePageExists": false,
+      "sourceLatestRevisionAt": null,
+      "sourceRevisionCount": 0,
+      "countMethod": "tx_key_unique_nonempty",
+      "qualityStatus": "missing_source",
+      "currentLineCount": 0,
+      "perVersionLineCounts": [
+        {
+          "version": "1.0",
+          "lineCount": 0
+        },
+        {
+          "version": "1.1",
+          "lineCount": 0
+        },
+        {
+          "version": "1.2",
+          "lineCount": 0
+        },
+        {
+          "version": "1.3",
+          "lineCount": 0
+        },
+        {
+          "version": "1.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.0",
+          "lineCount": 0
+        },
+        {
+          "version": "2.1",
+          "lineCount": 0
+        },
+        {
+          "version": "2.2",
+          "lineCount": 0
+        },
+        {
+          "version": "2.3",
+          "lineCount": 0
+        },
+        {
+          "version": "2.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.5",
+          "lineCount": 0
+        },
+        {
+          "version": "2.6",
+          "lineCount": 0
+        },
+        {
+          "version": "2.7",
+          "lineCount": 0
+        },
+        {
+          "version": "2.8",
+          "lineCount": 0
+        },
+        {
+          "version": "3.0",
+          "lineCount": 0
+        },
+        {
+          "version": "3.1",
+          "lineCount": 0
+        },
+        {
+          "version": "3.2",
+          "lineCount": 0
+        },
+        {
+          "version": "3.3",
+          "lineCount": 0
+        },
+        {
+          "version": "3.4",
+          "lineCount": 0
+        },
+        {
+          "version": "3.5",
+          "lineCount": 0
+        },
+        {
+          "version": "3.6",
+          "lineCount": 0
+        },
+        {
+          "version": "3.7",
+          "lineCount": 0
+        },
+        {
+          "version": "3.8",
+          "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
+        }
+      ],
+      "totalLineCount": 0,
+      "sources": [
+        "https://wutheringwaves.fandom.com/wiki/Lucielle%2FVoicelines"
+      ],
+      "generatedAt": "2026-12-25T18:47:46.583Z"
+    },
+    {
+      "characterId": "lucielle",
+      "debutVersion": "4.0",
+      "locale": "ja-JP",
+      "sourcePageTitle": "Lucielle/Voicelines/Japanese",
+      "sourcePageExists": false,
+      "sourceLatestRevisionAt": null,
+      "sourceRevisionCount": 0,
+      "countMethod": "tx_key_unique_nonempty",
+      "qualityStatus": "missing_source",
+      "currentLineCount": 0,
+      "perVersionLineCounts": [
+        {
+          "version": "1.0",
+          "lineCount": 0
+        },
+        {
+          "version": "1.1",
+          "lineCount": 0
+        },
+        {
+          "version": "1.2",
+          "lineCount": 0
+        },
+        {
+          "version": "1.3",
+          "lineCount": 0
+        },
+        {
+          "version": "1.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.0",
+          "lineCount": 0
+        },
+        {
+          "version": "2.1",
+          "lineCount": 0
+        },
+        {
+          "version": "2.2",
+          "lineCount": 0
+        },
+        {
+          "version": "2.3",
+          "lineCount": 0
+        },
+        {
+          "version": "2.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.5",
+          "lineCount": 0
+        },
+        {
+          "version": "2.6",
+          "lineCount": 0
+        },
+        {
+          "version": "2.7",
+          "lineCount": 0
+        },
+        {
+          "version": "2.8",
+          "lineCount": 0
+        },
+        {
+          "version": "3.0",
+          "lineCount": 0
+        },
+        {
+          "version": "3.1",
+          "lineCount": 0
+        },
+        {
+          "version": "3.2",
+          "lineCount": 0
+        },
+        {
+          "version": "3.3",
+          "lineCount": 0
+        },
+        {
+          "version": "3.4",
+          "lineCount": 0
+        },
+        {
+          "version": "3.5",
+          "lineCount": 0
+        },
+        {
+          "version": "3.6",
+          "lineCount": 0
+        },
+        {
+          "version": "3.7",
+          "lineCount": 0
+        },
+        {
+          "version": "3.8",
+          "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
+        }
+      ],
+      "totalLineCount": 0,
+      "sources": [
+        "https://wutheringwaves.fandom.com/wiki/Lucielle%2FVoicelines%2FJapanese"
+      ],
+      "generatedAt": "2026-12-25T18:47:46.583Z"
+    },
+    {
+      "characterId": "lucielle",
+      "debutVersion": "4.0",
+      "locale": "ko-KR",
+      "sourcePageTitle": "Lucielle/Voicelines/Korean",
+      "sourcePageExists": false,
+      "sourceLatestRevisionAt": null,
+      "sourceRevisionCount": 0,
+      "countMethod": "tx_key_unique_nonempty",
+      "qualityStatus": "missing_source",
+      "currentLineCount": 0,
+      "perVersionLineCounts": [
+        {
+          "version": "1.0",
+          "lineCount": 0
+        },
+        {
+          "version": "1.1",
+          "lineCount": 0
+        },
+        {
+          "version": "1.2",
+          "lineCount": 0
+        },
+        {
+          "version": "1.3",
+          "lineCount": 0
+        },
+        {
+          "version": "1.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.0",
+          "lineCount": 0
+        },
+        {
+          "version": "2.1",
+          "lineCount": 0
+        },
+        {
+          "version": "2.2",
+          "lineCount": 0
+        },
+        {
+          "version": "2.3",
+          "lineCount": 0
+        },
+        {
+          "version": "2.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.5",
+          "lineCount": 0
+        },
+        {
+          "version": "2.6",
+          "lineCount": 0
+        },
+        {
+          "version": "2.7",
+          "lineCount": 0
+        },
+        {
+          "version": "2.8",
+          "lineCount": 0
+        },
+        {
+          "version": "3.0",
+          "lineCount": 0
+        },
+        {
+          "version": "3.1",
+          "lineCount": 0
+        },
+        {
+          "version": "3.2",
+          "lineCount": 0
+        },
+        {
+          "version": "3.3",
+          "lineCount": 0
+        },
+        {
+          "version": "3.4",
+          "lineCount": 0
+        },
+        {
+          "version": "3.5",
+          "lineCount": 0
+        },
+        {
+          "version": "3.6",
+          "lineCount": 0
+        },
+        {
+          "version": "3.7",
+          "lineCount": 0
+        },
+        {
+          "version": "3.8",
+          "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
+        }
+      ],
+      "totalLineCount": 0,
+      "sources": [
+        "https://wutheringwaves.fandom.com/wiki/Lucielle%2FVoicelines%2FKorean"
+      ],
+      "generatedAt": "2026-12-25T18:47:46.583Z"
+    },
+    {
+      "characterId": "lucielle",
+      "debutVersion": "4.0",
+      "locale": "zh-CN",
+      "sourcePageTitle": "Lucielle/Voicelines/Chinese",
+      "sourcePageExists": false,
+      "sourceLatestRevisionAt": null,
+      "sourceRevisionCount": 0,
+      "countMethod": "tx_key_unique_nonempty",
+      "qualityStatus": "missing_source",
+      "currentLineCount": 0,
+      "perVersionLineCounts": [
+        {
+          "version": "1.0",
+          "lineCount": 0
+        },
+        {
+          "version": "1.1",
+          "lineCount": 0
+        },
+        {
+          "version": "1.2",
+          "lineCount": 0
+        },
+        {
+          "version": "1.3",
+          "lineCount": 0
+        },
+        {
+          "version": "1.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.0",
+          "lineCount": 0
+        },
+        {
+          "version": "2.1",
+          "lineCount": 0
+        },
+        {
+          "version": "2.2",
+          "lineCount": 0
+        },
+        {
+          "version": "2.3",
+          "lineCount": 0
+        },
+        {
+          "version": "2.4",
+          "lineCount": 0
+        },
+        {
+          "version": "2.5",
+          "lineCount": 0
+        },
+        {
+          "version": "2.6",
+          "lineCount": 0
+        },
+        {
+          "version": "2.7",
+          "lineCount": 0
+        },
+        {
+          "version": "2.8",
+          "lineCount": 0
+        },
+        {
+          "version": "3.0",
+          "lineCount": 0
+        },
+        {
+          "version": "3.1",
+          "lineCount": 0
+        },
+        {
+          "version": "3.2",
+          "lineCount": 0
+        },
+        {
+          "version": "3.3",
+          "lineCount": 0
+        },
+        {
+          "version": "3.4",
+          "lineCount": 0
+        },
+        {
+          "version": "3.5",
+          "lineCount": 0
+        },
+        {
+          "version": "3.6",
+          "lineCount": 0
+        },
+        {
+          "version": "3.7",
+          "lineCount": 0
+        },
+        {
+          "version": "3.8",
+          "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
+        }
+      ],
+      "totalLineCount": 0,
+      "sources": [
+        "https://wutheringwaves.fandom.com/wiki/Lucielle%2FVoicelines%2FChinese"
+      ],
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lucilla",
@@ -12536,13 +13904,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 68,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lucilla%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lucilla",
@@ -12647,13 +14019,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 68,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lucilla%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lucilla",
@@ -12758,13 +14134,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 68,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lucilla%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lucilla",
@@ -12869,13 +14249,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 68,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lucilla%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lucy",
@@ -12980,13 +14364,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 98,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lucy%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lucy",
@@ -13091,13 +14479,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 98,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lucy%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lucy",
@@ -13202,13 +14594,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 98,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lucy%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lucy",
@@ -13313,13 +14709,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 98,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lucy%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lumi",
@@ -13424,13 +14824,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 50,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lumi%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lumi",
@@ -13535,13 +14939,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 51,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lumi%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lumi",
@@ -13646,13 +15054,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 51,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lumi%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lumi",
@@ -13757,13 +15169,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 51,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lumi%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lupa",
@@ -13868,13 +15284,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 72,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lupa%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lupa",
@@ -13979,13 +15399,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lupa%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lupa",
@@ -14090,13 +15514,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lupa%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lupa",
@@ -14201,13 +15629,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lupa%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "luuk-herssen",
@@ -14312,13 +15744,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 81,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Luuk_Herssen%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "luuk-herssen",
@@ -14423,13 +15859,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Luuk_Herssen%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "luuk-herssen",
@@ -14534,13 +15974,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Luuk_Herssen%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "luuk-herssen",
@@ -14645,13 +16089,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 80,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Luuk_Herssen%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lynae",
@@ -14756,13 +16204,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 64,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lynae%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lynae",
@@ -14867,13 +16319,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lynae%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lynae",
@@ -14978,13 +16434,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lynae%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "lynae",
@@ -15089,13 +16549,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Lynae%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "mornye",
@@ -15200,13 +16664,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Mornye%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "mornye",
@@ -15311,13 +16779,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Mornye%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "mornye",
@@ -15422,13 +16894,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Mornye%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "mornye",
@@ -15533,13 +17009,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Mornye%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "mortefi",
@@ -15644,13 +17124,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 64,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Mortefi%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "mortefi",
@@ -15755,13 +17239,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Mortefi%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "mortefi",
@@ -15866,13 +17354,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Mortefi%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "mortefi",
@@ -15977,13 +17469,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 63,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Mortefi%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "phoebe",
@@ -16088,13 +17584,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 61,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Phoebe%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "phoebe",
@@ -16199,13 +17699,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 60,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Phoebe%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "phoebe",
@@ -16310,13 +17814,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 60,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Phoebe%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "phoebe",
@@ -16421,13 +17929,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 60,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Phoebe%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "phrolova",
@@ -16532,13 +18044,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 67,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Phrolova%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "phrolova",
@@ -16643,13 +18159,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 70,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Phrolova%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "phrolova",
@@ -16754,13 +18274,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 70,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Phrolova%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "phrolova",
@@ -16865,13 +18389,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 70,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Phrolova%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "qingxiao",
@@ -16976,13 +18504,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 85,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Qingxiao%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "qingxiao",
@@ -17087,13 +18619,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 85,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Qingxiao%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "qingxiao",
@@ -17198,13 +18734,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 85,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Qingxiao%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "qingxiao",
@@ -17309,13 +18849,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 85,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Qingxiao%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "qiuyuan",
@@ -17420,13 +18964,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Qiuyuan%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "qiuyuan",
@@ -17531,13 +19079,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Qiuyuan%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "qiuyuan",
@@ -17642,13 +19194,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Qiuyuan%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "qiuyuan",
@@ -17753,13 +19309,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Qiuyuan%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rebecca",
@@ -17864,13 +19424,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 69,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rebecca%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rebecca",
@@ -17975,13 +19539,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 69,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rebecca%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rebecca",
@@ -18086,13 +19654,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 69,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rebecca%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rebecca",
@@ -18197,13 +19769,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 69,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rebecca%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "roccia",
@@ -18308,13 +19884,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 66,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Roccia%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "roccia",
@@ -18419,13 +19999,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Roccia%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "roccia",
@@ -18530,13 +20114,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Roccia%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "roccia",
@@ -18641,13 +20229,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Roccia%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover",
@@ -18752,13 +20344,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover",
@@ -18863,13 +20459,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover",
@@ -18974,13 +20574,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 52,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover",
@@ -19085,13 +20689,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 55,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-aero",
@@ -19196,13 +20804,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-aero",
@@ -19307,13 +20919,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-aero",
@@ -19418,13 +21034,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 52,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-aero",
@@ -19529,13 +21149,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 55,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-electro",
@@ -19640,13 +21264,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-electro",
@@ -19751,13 +21379,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-electro",
@@ -19862,13 +21494,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 52,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-electro",
@@ -19973,13 +21609,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 55,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-havoc",
@@ -20084,13 +21724,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-havoc",
@@ -20195,13 +21839,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-havoc",
@@ -20306,13 +21954,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 52,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-havoc",
@@ -20417,13 +22069,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 55,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-spectro",
@@ -20528,13 +22184,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-spectro",
@@ -20639,13 +22299,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-spectro",
@@ -20750,13 +22414,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 52,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "rover-spectro",
@@ -20861,13 +22529,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 55,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Rover%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "sanhua",
@@ -20972,13 +22644,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 61,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Sanhua%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "sanhua",
@@ -21083,13 +22759,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 60,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Sanhua%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "sanhua",
@@ -21194,13 +22874,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 60,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Sanhua%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "sanhua",
@@ -21305,13 +22989,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 60,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Sanhua%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "shorekeeper",
@@ -21416,13 +23104,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 68,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Shorekeeper%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "shorekeeper",
@@ -21527,13 +23219,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 61,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Shorekeeper%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "shorekeeper",
@@ -21638,13 +23334,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 61,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Shorekeeper%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "shorekeeper",
@@ -21749,13 +23449,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 61,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Shorekeeper%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "sigrika",
@@ -21860,13 +23564,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 76,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Sigrika%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "sigrika",
@@ -21971,13 +23679,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Sigrika%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "sigrika",
@@ -22082,13 +23794,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Sigrika%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "sigrika",
@@ -22193,13 +23909,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 74,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Sigrika%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "suisui",
@@ -22304,13 +24024,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 78,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Suisui%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "suisui",
@@ -22415,13 +24139,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 78,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Suisui%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "suisui",
@@ -22526,13 +24254,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 78,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Suisui%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "suisui",
@@ -22637,13 +24369,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 78,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Suisui%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "suoming",
@@ -22748,13 +24484,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Suoming%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "suoming",
@@ -22859,13 +24599,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Suoming%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "suoming",
@@ -22970,13 +24714,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Suoming%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "suoming",
@@ -23081,13 +24829,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 71,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Suoming%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "taoqi",
@@ -23192,13 +24944,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 76,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Taoqi%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "taoqi",
@@ -23303,13 +25059,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 64,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Taoqi%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "taoqi",
@@ -23414,13 +25174,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 64,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Taoqi%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "taoqi",
@@ -23525,13 +25289,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 67,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Taoqi%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "verina",
@@ -23636,13 +25404,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 60,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Verina%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "verina",
@@ -23747,13 +25519,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Verina%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "verina",
@@ -23858,13 +25634,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Verina%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "verina",
@@ -23969,13 +25749,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 63,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Verina%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "xiangli-yao",
@@ -24080,13 +25864,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "xiangli-yao",
@@ -24191,13 +25979,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "xiangli-yao",
@@ -24302,13 +26094,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "xiangli-yao",
@@ -24413,13 +26209,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yangyang",
@@ -24524,13 +26324,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yangyang%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yangyang",
@@ -24635,13 +26439,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yangyang%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yangyang",
@@ -24746,13 +26554,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yangyang%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yangyang",
@@ -24857,13 +26669,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 58,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yangyang%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yangyang-xuanling",
@@ -24968,13 +26784,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 83,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yangyang%3A_Xuanling%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yangyang-xuanling",
@@ -25079,13 +26899,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 83,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yangyang%3A_Xuanling%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yangyang-xuanling",
@@ -25190,13 +27014,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 83,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yangyang%3A_Xuanling%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yangyang-xuanling",
@@ -25301,13 +27129,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 83,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yangyang%3A_Xuanling%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yinlin",
@@ -25412,13 +27244,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 67,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yinlin%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yinlin",
@@ -25523,13 +27359,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yinlin%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yinlin",
@@ -25634,13 +27474,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yinlin%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yinlin",
@@ -25745,13 +27589,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 65,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yinlin%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "youhu",
@@ -25856,13 +27704,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 66,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Youhu%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "youhu",
@@ -25967,13 +27819,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 59,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Youhu%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "youhu",
@@ -26078,13 +27934,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 60,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Youhu%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "youhu",
@@ -26189,13 +28049,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 60,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Youhu%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yuanwu",
@@ -26300,13 +28164,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 64,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yuanwu%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yuanwu",
@@ -26411,13 +28279,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 61,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yuanwu%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yuanwu",
@@ -26522,13 +28394,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 62,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yuanwu%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "yuanwu",
@@ -26633,13 +28509,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 63,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Yuanwu%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "zani",
@@ -26744,13 +28624,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 73,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Zani%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "zani",
@@ -26855,13 +28739,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 72,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Zani%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "zani",
@@ -26966,13 +28854,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Zani%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "zani",
@@ -27077,13 +28969,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 75,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Zani%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "zhezhi",
@@ -27188,13 +29084,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Zhezhi%2FVoicelines"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "zhezhi",
@@ -27299,13 +29199,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 56,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Zhezhi%2FVoicelines%2FJapanese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "zhezhi",
@@ -27410,13 +29314,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 57,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Zhezhi%2FVoicelines%2FKorean"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     },
     {
       "characterId": "zhezhi",
@@ -27521,13 +29429,17 @@
         {
           "version": "3.8",
           "lineCount": 0
+        },
+        {
+          "version": "4.0",
+          "lineCount": 0
         }
       ],
       "totalLineCount": 57,
       "sources": [
         "https://wutheringwaves.fandom.com/wiki/Zhezhi%2FVoicelines%2FChinese"
       ],
-      "generatedAt": "2026-12-25T06:20:12.278Z"
+      "generatedAt": "2026-12-25T18:47:46.583Z"
     }
   ]
 }
