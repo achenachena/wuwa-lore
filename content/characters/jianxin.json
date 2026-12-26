@@ -13,7 +13,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Jianxin",
-    "scrapedAt": "2026-12-25T18:47:46.583Z",
+    "scrapedAt": "2026-12-26T06:07:41.374Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
