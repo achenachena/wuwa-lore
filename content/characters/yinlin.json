@@ -13,7 +13,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Yinlin",
-    "scrapedAt": "2026-12-28T06:52:34.865Z",
+    "scrapedAt": "2026-12-28T22:38:27.693Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
