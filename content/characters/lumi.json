@@ -13,7 +13,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Lumi",
-    "scrapedAt": "2026-12-28T22:38:27.693Z",
+    "scrapedAt": "2026-12-29T07:19:40.418Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
