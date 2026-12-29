@@ -11,7 +11,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Shorekeeper",
-    "scrapedAt": "2026-12-29T07:19:40.418Z",
+    "scrapedAt": "2026-12-29T20:06:05.648Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
