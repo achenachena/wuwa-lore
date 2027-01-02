@@ -11,7 +11,7 @@
   "locale": "en-US",
   "source": {
     "sourceUrl": "https://wutheringwaves.fandom.com/wiki/Augusta",
-    "scrapedAt": "2027-01-02T06:40:11.161Z",
+    "scrapedAt": "2027-01-02T18:31:44.684Z",
     "editor": "scripts/sync-fandom-data.ts"
   }
 }
